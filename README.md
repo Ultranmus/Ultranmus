@@ -1,9 +1,56 @@
-- 👋 Hi, I’m @Ultranmus
-- 👀 I’m interested in app development. 
-- 🌱 I’m currently learning flutter. 
-- 💞️ I’m looking to collaborate on flutter apps.
+<h1 align="center">Hey, I'm Himanshu 👋</h1>
 
-<!---
-Ultranmus/Ultranmus is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  <a href="https://himanshumathpal.in">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Team+lead+who+still+ships+code;Flutter+%C2%B7+Next.js+%C2%B7+Cloudflare+%C2%B7+AWS;Fixing+bugs+in+AWS+and+Google+open+source;Building+editors+that+run+in+the+browser" alt="Typing intro" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://himanshumathpal.in"><img src="https://img.shields.io/badge/Portfolio-himanshumathpal.in-000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/mathpalhimanshu33"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://medium.com/@hashmack007"><img src="https://img.shields.io/badge/Medium-000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://stackoverflow.com/users/22646405/ultranmus"><img src="https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="https://cal.com/himanshumathpal/intro"><img src="https://img.shields.io/badge/Book_a_call-111?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a call" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/4.5_years-shipping_to_production-58A6FF?style=for-the-badge&labelColor=161B22" alt="4.5 years shipping to production" />
+  <img src="https://img.shields.io/badge/9K%2B%2Fmonth-pub.dev_downloads-A371F7?style=for-the-badge&labelColor=161B22" alt="9K+ monthly pub.dev downloads" />
+  <img src="https://img.shields.io/badge/50K%2B-app_downloads-3FB950?style=for-the-badge&labelColor=161B22" alt="50K+ app downloads" />
+</p>
+
+### ⚡ Right now
+
+- 🧑‍💻 **Leading the engineering team** at **[Kumba.ai](https://kumba.ai)**, an AI marketing platform: frontend end to end, cloud, and the new mobile app
+- 🎬 **Building** Video Ultra, a video editor that runs entirely in the browser, and Rivarto, competitor content intelligence
+- 🔀 **Fixing bugs** in AWS and Google open source, one PR at a time
+- 🌏 Based in **Delhi, India**, working remote
+
+## 🚀 Things I've built
+
+| | Project | What it does |
+|---|---|---|
+| 🤖 | **[Kumba.ai](https://kumba.ai)** · <sub>team lead</sub> | AI marketing platform: image and video tools, multi-platform posting and scheduling, and an AI copilot that plans a 15-day campaign. Canva integration, Shopline plugin, white-label builds. |
+| 🎥 | **[Azuri](https://getazuri.com)** · <sub>by Kumba.ai</sub> | Turns a product photo and one line of brief into a lifelike UGC video or product ad, with the creator, hook, captions and music picked for you. I built the getazuri.com site. |
+| 🎬 | **[Video Ultra](https://github.com/Ultranmus/video-ultra)** · [playground](https://video-ultra-playground.vercel.app) | A free, fully typed video editor for React and Next.js. Runs entirely in the browser on WebCodecs + WebGPU, on phones and desktops, and never uploads your media. |
+| 🖼️ | **[Image Ultra](https://github.com/Ultranmus/image-ultra)** · [demo](https://imageultra.ashvattech.com) · [npm](https://www.npmjs.com/package/@image-ultra/react) | A typed image editor for React. WebGL2 exports 48MP photos at full size, even on iPhone. Every edit is JSON you can reopen. WCAG 2.2 AA. |
+| 🔭 | **Rivarto** · <sub>private, in progress</sub> | Competitor content intelligence: discover, monitor and analyze public posts from YouTube, Instagram, TikTok, Facebook and X, with charts and AI analysis. Next.js 16, Neon, Drizzle. |
+| ✂️ | **[Recut](https://github.com/Ultranmus/recut)** · [live](https://recut.ashvattech.com) | Turns one long podcast into a week of captioned clips for Reels, LinkedIn, X and Shorts, briefed by voice. Built solo for a hackathon. |
+| ⚡ | **[Nextify](https://himanshumathpal.in/projects/nextify)** | Paste a Framer URL, get back a clean Next.js project you own. Checked against 20 animation-heavy templates. |
+| 📰 | **[NewsTok.ai](https://himanshumathpal.in/projects/newstok)** | Multilingual Flutter news app for Android and iOS. **50,000+ downloads**, 4★. |
+| 📦 | **[contentsize_tabbarview](https://pub.dev/packages/contentsize_tabbarview)** | A Flutter package on pub.dev, **9,000+ downloads a month**. |
+
+## 🛠️ Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,ts,react,nextjs,astro,tailwind&theme=dark" alt="Mobile and web" /><br />
+  <img src="https://skillicons.dev/icons?i=cloudflare,aws,gcp,vercel,nodejs,postgres,java,androidstudio&theme=dark" alt="Cloud and backend" />
+</p>
+
+## ✍️ Elsewhere
+
+- 📝 My [Medium article](https://medium.com/@hashmack007) on infinite pagination in Flutter stayed in the **top 3 trending Flutter articles for 6 months**.
+- 💬 ~500 reputation on [Stack Overflow](https://stackoverflow.com/users/22646405/ultranmus) answering Flutter and Android questions.
+
+<p align="center"><sub><code>$ git commit -m "ship it"</code> · leading a team by day, sending PRs to AWS and Google by night</sub></p>
