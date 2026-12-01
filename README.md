@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://himanshumathpal.in">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Team+lead+who+still+ships+code;Flutter+%C2%B7+Next.js+%C2%B7+Cloudflare+%C2%B7+AWS;Fixing+bugs+in+AWS+and+Google+open+source;Building+editors+that+run+in+the+browser" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&lines=Team+lead+who+still+ships+code;Flutter+%C2%B7+Next.js+%C2%B7+Cloudflare+%C2%B7+AWS;Fixing+bugs+in+AWS%2C+Google+and+Vercel+open+source;Building+editors+that+run+in+the+browser" alt="Typing intro" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 - 🧑‍💻 **Leading the engineering team** at **[Kumba.ai](https://kumba.ai)**, an AI marketing platform: frontend end to end, cloud, and the new mobile app
 - 🎬 **Building** Video Ultra, a video editor that runs entirely in the browser, and Rivarto, competitor content intelligence
-- 🔀 **Fixing bugs** in AWS and Google open source, one PR at a time
+- 🔀 **Fixing bugs** in AWS, Google, Vercel and Cloudflare open source, one PR at a time
 - 🌏 Based in **Delhi, India**, working remote
 
 ## 🚀 Things I've built
@@ -41,6 +41,20 @@
 | 📰 | **[NewsTok.ai](https://himanshumathpal.in/projects/newstok)** | Multilingual Flutter news app for Android and iOS. **50,000+ downloads**, 4★. |
 | 📦 | **[contentsize_tabbarview](https://pub.dev/packages/contentsize_tabbarview)** | A Flutter package on pub.dev, **9,000+ downloads a month**. |
 
+## 🔀 Open source
+
+Merged fixes in projects I use every day:
+
+| Project | What I fixed |
+|---|---|
+| **[AWS jsii](https://github.com/aws/jsii-compiler/pulls?q=is%3Apr+author%3AUltranmus+is%3Amerged)** · <sub>5 PRs</sub> | Checks for re-declared interface properties, four-digit diagnostic codes, clearer tsconfig and `package.json` errors, `--fail-on-warnings` counting |
+| **[Firebase CLI](https://github.com/firebase/firebase-tools/pull/11598)** | OAuth token requests ignored `HTTPS_PROXY`, so the CLI hung behind corporate proxies |
+| **[Vercel Workflow](https://github.com/vercel/workflow/pull/5784)** · <sub>co-author</sub> | Found why the QuickJS sandbox turned `[0.1, 0.2]` into `[0.1, 0.1]` and wrapped large bigints; fixed upstream in quickjs-wasi |
+| **[Cloudflare docs](https://github.com/cloudflare/cloudflare-docs/pull/35656)** | Email Service: the Workers Free plan still limits recipients |
+| **[Codemagic CLI](https://github.com/codemagic-ci-cd/cli-tools/pull/512)** | `--include-uploaded-builds` for Google Play build numbers |
+
+<sub>In review: Firebase, Supabase and Vercel Chat SDK. [All my PRs →](https://github.com/search?q=is%3Apr+author%3AUltranmus+-user%3AUltranmus&type=pullrequests)</sub>
+
 ## 🛠️ Stack
 
 <p>
@@ -53,4 +67,4 @@
 - 📝 My [Medium article](https://medium.com/@hashmack007) on infinite pagination in Flutter stayed in the **top 3 trending Flutter articles for 6 months**.
 - 💬 ~500 reputation on [Stack Overflow](https://stackoverflow.com/users/22646405/ultranmus) answering Flutter and Android questions.
 
-<p align="center"><sub><code>$ git commit -m "ship it"</code> · leading a team by day, sending PRs to AWS and Google by night</sub></p>
+<p align="center"><sub><code>$ git commit -m "ship it"</code> · leading a team by day, sending PRs to open source by night</sub></p>
