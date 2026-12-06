@@ -49,6 +49,7 @@ Merged fixes in projects I use every day:
 |---|---|
 | **[AWS jsii](https://github.com/aws/jsii-compiler/pulls?q=is%3Apr+author%3AUltranmus+is%3Amerged)** · <sub>5 PRs</sub> | Checks for re-declared interface properties, four-digit diagnostic codes, clearer tsconfig and `package.json` errors, `--fail-on-warnings` counting |
 | **[Firebase CLI](https://github.com/firebase/firebase-tools/pull/11598)** | OAuth token requests ignored `HTTPS_PROXY`, so the CLI hung behind corporate proxies |
+| **[Ionic](https://github.com/ionic-team/ionic-framework/pull/31868)** | An inline popover stayed open over the page, backdrop and all, after the element it was declared in was removed |
 | **[Storybook](https://github.com/storybookjs/storybook/pull/37948)** | The addon panel went blank when the selected panel (like Controls) was disabled in the next story |
 | **[Vercel Workflow](https://github.com/vercel/workflow/pull/5784)** · <sub>co-author</sub> | Found why the QuickJS sandbox turned `[0.1, 0.2]` into `[0.1, 0.1]` and wrapped large bigints; fixed upstream in quickjs-wasi |
 | **[Cloudflare docs](https://github.com/cloudflare/cloudflare-docs/pull/35656)** | Email Service: the Workers Free plan still limits recipients |
